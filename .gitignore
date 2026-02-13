@@ -1,0 +1,24 @@
+﻿# Simulation files
+sim/work/
+*.wlf
+*.vstf
+transcript
+vsim.dbg
+*.vcd
+
+# Compiled files
+*.o
+*.elf
+*.bin
+
+# Editor files
+.vscode/
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Windows specific
+desktop.ini
