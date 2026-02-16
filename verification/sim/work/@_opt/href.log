@@ -1,0 +1,9 @@
+BEGIN 3:mem_if:fast__1:work
+    wstrb :  1:mem_interconnect:fast:work 1:simple_ram:fast:work 1:riscv_core_wrapper:fast:work
+    addr :  1:mem_interconnect:fast:work 1:boot_rom:fast:work 1:simple_ram:fast:work 1:riscv_core_wrapper:fast:work 1:pmu:fast:work
+    rdata :  1:mem_interconnect:fast:work 1:boot_rom:fast:work 1:simple_ram:fast:work 1:riscv_core_wrapper:fast:work 1:pmu:fast:work
+    ready :  1:mem_interconnect:fast:work 1:boot_rom:fast:work 1:simple_ram:fast:work 1:riscv_core_wrapper:fast:work 1:pmu:fast:work
+    wdata :  1:mem_interconnect:fast:work 1:simple_ram:fast:work 1:riscv_core_wrapper:fast:work 1:pmu:fast:work
+    valid :  1:mem_interconnect:fast:work 1:boot_rom:fast:work 1:simple_ram:fast:work 1:riscv_core_wrapper:fast:work 1:pmu:fast:work
+    we :  1:mem_interconnect:fast:work 1:boot_rom:fast:work 1:simple_ram:fast:work 1:riscv_core_wrapper:fast:work 1:pmu:fast:work
+END 
