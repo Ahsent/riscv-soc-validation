@@ -41,7 +41,7 @@ module tb_soc_top;
         .pwr_good      (pwr_good)
     );
 
-        //==========================================================================
+    //==========================================================================
     // SystemVerilog Assertions
     //==========================================================================
     
@@ -65,6 +65,23 @@ module tb_soc_top;
         .mem_addr     (dut.cpu_bus.addr),
         .mem_rdata    (dut.cpu_bus.rdata)
     );
+    
+    //==========================================================================
+    // Functional Coverage Collection
+    //==========================================================================
+        // COMMENTED OUT - Requires full Questa license, not available in Starter Edition
+    /*
+    soc_coverage u_coverage (
+        .clk          (clk),
+        .rst_n        (rst_n),
+        .pmu_state    (dut.pmu_state),
+        .boot_stage   (dut.boot_stage),
+        .boot_complete(dut.boot_complete),
+        .pwr_good     (dut.pwr_good),
+        .mem_addr     (dut.cpu_bus.addr),
+        .mem_valid    (dut.cpu_bus.valid)
+    );
+    */
     
     //==========================================================================
     // Test Stimulus

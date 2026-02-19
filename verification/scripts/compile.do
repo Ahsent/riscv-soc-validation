@@ -43,6 +43,10 @@ vlog -sv -work work +incdir+$RTL_ROOT/common $RTL_ROOT/integration/soc_top.sv
 echo "Compiling assertions..."
 vlog -sv -work work +incdir+$RTL_ROOT/common $PROJECT_ROOT/verification/assertions/soc_assertions.sv
 
+# Compile coverage
+# echo "Compiling coverage..."
+# vlog -sv -work work +incdir+$RTL_ROOT/common $PROJECT_ROOT/verification/coverage/soc_coverage.sv
+
 # Compile testbench
 echo "Compiling testbench..."
 vlog -sv -work work +incdir+$RTL_ROOT/common $TB_ROOT/tb_soc_top.sv

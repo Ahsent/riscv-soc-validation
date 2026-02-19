@@ -1,7 +1,7 @@
 # simulate.do - Run simulation
 # Fixed for Questa Starter Edition
 
-# Load design
+# Load design (no coverage - not supported in Starter Edition)
 vsim -voptargs="+acc" tb_soc_top
 
 # Add waves - Top level
