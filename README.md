@@ -35,7 +35,7 @@ cd verification
 ```
 
 ## Author
-[Hussin Abdullah]
+Hussin Abdullah
 Focus: Digital Design & Pre-Silicon Validation
 
 ## Platform
