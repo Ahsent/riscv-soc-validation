@@ -12,14 +12,14 @@ Z0 !s99 nomlopt
 cModel Technology
 Z1 dC:/Users/Hussin/riscv-soc-validation/verification/sim
 T_opt
-!s110 1771224463
-VdM2FEAX`JDo^<_]8DZ4`G2
+!s110 1771460451
+VHI=OC@MJ=:_FNOFBQm0o]3
 04 10 4 work tb_soc_top fast 0
-=1-7497799fc3ed-6992bd8e-233-960
+=1-7497799fc3ed-69965763-14b-67bc
 R0
 !s12f OEM100
 !s12b OEM100
-!s124 OEM10U12 
+!s124 OEM10U13 
 !s135 nogc
 o-quiet -auto_acc_if_foreign -work work +acc
 Z2 tCvgOpt 0
@@ -30,7 +30,7 @@ Z3 2C:/Users/Hussin/riscv-soc-validation/rtl/boot/boot_rom.sv
 Z4 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
 Z5 DXx4 work 7 soc_pkg 0 22 kLN1^WJUlULN_W1AX=UW73
 DXx4 work 16 boot_rom_sv_unit 0 22 <DE`cI@8`bR1]X6C;23<O1
-Z6 !s110 1771224460
+Z6 !s110 1771460448
 Z7 VDg1SIo80bB@j0V0VzS_@n1
 r1
 !s85 0
@@ -47,7 +47,7 @@ Z10 FC:/Users/Hussin/riscv-soc-validation/rtl/boot/boot_rom.sv
 L0 11 186
 Z11 OL;L;2024.3;79
 31
-Z12 !s108 1771224460.000000
+Z12 !s108 1771460448.000000
 Z13 !s107 C:/Users/Hussin/riscv-soc-validation/rtl/boot/boot_rom.sv|
 Z14 !s90 -sv|-work|work|+incdir+C:/Users/Hussin/riscv-soc-validation/rtl/common|C:/Users/Hussin/riscv-soc-validation/rtl/boot/boot_rom.sv|
 !i113 0
@@ -85,7 +85,7 @@ R2
 Ymem_if
 2C:/Users/Hussin/riscv-soc-validation/rtl/common/mem_if.sv
 R4
-Z18 !s110 1771224459
+R6
 !i10b 1
 !s100 `2V8UkahB3=4jic78WM7G3
 Ik@B5L^AfkN97LQ53Fo:M^1
@@ -95,13 +95,13 @@ w1771020172
 8C:/Users/Hussin/riscv-soc-validation/rtl/common/mem_if.sv
 FC:/Users/Hussin/riscv-soc-validation/rtl/common/mem_if.sv
 !i122 1
-Z19 L0 8 0
+Z18 L0 8 0
 R7
 R11
 r1
 !s85 0
 31
-Z20 !s108 1771224459.000000
+R12
 !s107 C:/Users/Hussin/riscv-soc-validation/rtl/common/mem_if.sv|
 !s90 -sv|-work|work|+incdir+C:/Users/Hussin/riscv-soc-validation/rtl/common|C:/Users/Hussin/riscv-soc-validation/rtl/common/mem_if.sv|
 !i113 0
@@ -109,11 +109,11 @@ R15
 R16
 R2
 vmem_interconnect
-Z21 2C:/Users/Hussin/riscv-soc-validation/rtl/integration/mem_interconnect.sv
+Z19 2C:/Users/Hussin/riscv-soc-validation/rtl/integration/mem_interconnect.sv
 R4
 R5
 DXx4 work 24 mem_interconnect_sv_unit 0 22 _GSdiKMmWV@7R_>Wla@^l2
-R6
+Z20 !s110 1771460449
 R7
 r1
 !s85 0
@@ -123,14 +123,14 @@ IeOSo]G=:CJceG@bMJJMaS1
 !s105 mem_interconnect_sv_unit
 S1
 R1
-Z22 w1771223427
-Z23 8C:/Users/Hussin/riscv-soc-validation/rtl/integration/mem_interconnect.sv
-Z24 FC:/Users/Hussin/riscv-soc-validation/rtl/integration/mem_interconnect.sv
+Z21 w1771223427
+Z22 8C:/Users/Hussin/riscv-soc-validation/rtl/integration/mem_interconnect.sv
+Z23 FC:/Users/Hussin/riscv-soc-validation/rtl/integration/mem_interconnect.sv
 !i122 7
 L0 11 103
 R11
 31
-R12
+Z24 !s108 1771460449.000000
 Z25 !s107 C:/Users/Hussin/riscv-soc-validation/rtl/integration/mem_interconnect.sv|
 Z26 !s90 -sv|-work|work|+incdir+C:/Users/Hussin/riscv-soc-validation/rtl/common|C:/Users/Hussin/riscv-soc-validation/rtl/integration/mem_interconnect.sv|
 !i113 0
@@ -138,10 +138,10 @@ R15
 R16
 R2
 Xmem_interconnect_sv_unit
-R21
+R19
 R4
 R5
-R6
+R20
 V_GSdiKMmWV@7R_>Wla@^l2
 r1
 !s85 0
@@ -151,14 +151,14 @@ I_GSdiKMmWV@7R_>Wla@^l2
 !i103 1
 S1
 R1
+R21
 R22
 R23
-R24
 !i122 7
 R17
 R11
 31
-R12
+R24
 R25
 R26
 !i113 0
@@ -167,7 +167,7 @@ R16
 R2
 vpicorv32
 Z27 2C:/Users/Hussin/riscv-soc-validation/rtl/core/picorv32.v
-R18
+R6
 !i10b 1
 !s100 Mm3K?3oDW=bDg9=NmciU[2
 I3Qg[@a32X>C[><X6>2gMP2
@@ -182,7 +182,7 @@ R11
 r1
 !s85 0
 31
-R20
+R12
 Z31 !s107 C:/Users/Hussin/riscv-soc-validation/rtl/core/picorv32.v|
 Z32 !s90 -work|work|C:/Users/Hussin/riscv-soc-validation/rtl/core/picorv32.v|
 !i113 0
@@ -190,7 +190,7 @@ Z33 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
 R2
 vpicorv32_axi
 R27
-R18
+R6
 !i10b 1
 !s100 lD`b`]EHY>;D>d^@KEkRL3
 IeD][>Njgge=9Pg7KLNi6j3
@@ -205,7 +205,7 @@ R11
 r1
 !s85 0
 31
-R20
+R12
 R31
 R32
 !i113 0
@@ -213,7 +213,7 @@ R33
 R2
 vpicorv32_axi_adapter
 R27
-R18
+R6
 !i10b 1
 !s100 Q:9Wb[@G0BmTC0VHQXUF70
 IG5j>7:ZYE0RPVYBif:LBI2
@@ -228,7 +228,7 @@ R11
 r1
 !s85 0
 31
-R20
+R12
 R31
 R32
 !i113 0
@@ -236,7 +236,7 @@ R33
 R2
 vpicorv32_pcpi_div
 R27
-R18
+R6
 !i10b 1
 !s100 ;4hImOdRc1;`LN@OJP9:V2
 I6H><4XL=GAmi60eEf^G;33
@@ -251,7 +251,7 @@ R11
 r1
 !s85 0
 31
-R20
+R12
 R31
 R32
 !i113 0
@@ -259,7 +259,7 @@ R33
 R2
 vpicorv32_pcpi_fast_mul
 R27
-R18
+R6
 !i10b 1
 !s100 Kg4S^HQclF[Jd7P`Hc1Je1
 I491JkCn@FeaFMlbdV:GCm1
@@ -274,7 +274,7 @@ R11
 r1
 !s85 0
 31
-R20
+R12
 R31
 R32
 !i113 0
@@ -282,7 +282,7 @@ R33
 R2
 vpicorv32_pcpi_mul
 R27
-R18
+R6
 !i10b 1
 !s100 lOlL9BlHWd`FER>E:;9?I0
 IG99`:FI_if8ZBDlY9DY;T0
@@ -297,7 +297,7 @@ R11
 r1
 !s85 0
 31
-R20
+R12
 R31
 R32
 !i113 0
@@ -305,7 +305,7 @@ R33
 R2
 vpicorv32_regs
 R27
-R18
+R6
 !i10b 1
 !s100 LUe=7Mh8_]II<N60mg8Af2
 I^^[lig1Q8ZZ0Qz]R?H=3A2
@@ -320,7 +320,7 @@ R11
 r1
 !s85 0
 31
-R20
+R12
 R31
 R32
 !i113 0
@@ -328,7 +328,7 @@ R33
 R2
 vpicorv32_wb
 R27
-R18
+R6
 !i10b 1
 !s100 UV@Ee?0hWiM[Ug7_dHXNI0
 I<aP<iJTl00kGY=6853JdX2
@@ -343,7 +343,7 @@ R11
 r1
 !s85 0
 31
-R20
+R12
 R31
 R32
 !i113 0
@@ -359,16 +359,16 @@ R7
 r1
 !s85 0
 !i10b 1
-!s100 XZGZH>Lh9F=OEn;KOL1:Y0
-IIFSN[E6`_`9c4jEJADSz03
+!s100 SKe;2@Ed?iePL1NG`A<<;1
+II;nTBV2Q>E5045P4ENzLM0
 !s105 pmu_sv_unit
 S1
 R1
-Z35 w1771223696
+Z35 w1771460431
 Z36 8C:/Users/Hussin/riscv-soc-validation/rtl/pmu/pmu.sv
 Z37 FC:/Users/Hussin/riscv-soc-validation/rtl/pmu/pmu.sv
 !i122 4
-L0 14 173
+L0 14 175
 R11
 31
 R12
@@ -411,7 +411,7 @@ Z40 2C:/Users/Hussin/riscv-soc-validation/rtl/core/riscv_core_wrapper.sv
 R4
 R5
 DXx4 work 26 riscv_core_wrapper_sv_unit 0 22 E59VZkXiz[fdnHRZQ]ACI1
-R6
+R20
 R7
 r1
 !s85 0
@@ -439,7 +439,7 @@ Xriscv_core_wrapper_sv_unit
 R40
 R4
 R5
-R6
+R20
 VE59VZkXiz[fdnHRZQ]ACI1
 r1
 !s85 0
@@ -453,7 +453,7 @@ R41
 R42
 R43
 !i122 6
-R19
+R18
 R11
 31
 R12
@@ -466,7 +466,7 @@ R2
 vsimple_ram
 2C:/Users/Hussin/riscv-soc-validation/rtl/common/simple_ram.sv
 R4
-R18
+R6
 !i10b 1
 !s100 jj2nK>@`ED;AB;7?`jH7>2
 IA][G28nKd7?o^oYzK^7a`1
@@ -482,9 +482,66 @@ R11
 r1
 !s85 0
 31
-R20
+R12
 !s107 C:/Users/Hussin/riscv-soc-validation/rtl/common/simple_ram.sv|
 !s90 -sv|-work|work|+incdir+C:/Users/Hussin/riscv-soc-validation/rtl/common|C:/Users/Hussin/riscv-soc-validation/rtl/common/simple_ram.sv|
+!i113 0
+R15
+R16
+R2
+vsoc_assertions
+Z46 2C:/Users/Hussin/riscv-soc-validation/verification/assertions/soc_assertions.sv
+R4
+R5
+DXx4 work 22 soc_assertions_sv_unit 0 22 A>lRK]c6XJbXA36W?WQ0=1
+R20
+R7
+r1
+!s85 0
+!i10b 1
+!s100 =Z2oKl^1Ja=2BRdXRSd;j3
+I0G`mJ`;8:K@;hEo978^Mb1
+!s105 soc_assertions_sv_unit
+S1
+R1
+Z47 w1771460041
+Z48 8C:/Users/Hussin/riscv-soc-validation/verification/assertions/soc_assertions.sv
+Z49 FC:/Users/Hussin/riscv-soc-validation/verification/assertions/soc_assertions.sv
+!i122 9
+L0 9 133
+R11
+31
+R24
+Z50 !s107 C:/Users/Hussin/riscv-soc-validation/verification/assertions/soc_assertions.sv|
+Z51 !s90 -sv|-work|work|+incdir+C:/Users/Hussin/riscv-soc-validation/rtl/common|C:/Users/Hussin/riscv-soc-validation/verification/assertions/soc_assertions.sv|
+!i113 0
+R15
+R16
+R2
+Xsoc_assertions_sv_unit
+R46
+R4
+R5
+R20
+VA>lRK]c6XJbXA36W?WQ0=1
+r1
+!s85 0
+!i10b 1
+!s100 ]HMdIc6gUHzXUE9[fK:ST0
+IA>lRK]c6XJbXA36W?WQ0=1
+!i103 1
+S1
+R1
+R47
+R48
+R49
+!i122 9
+Z52 L0 7 0
+R11
+31
+R24
+R50
+R51
 !i113 0
 R15
 R16
@@ -492,7 +549,7 @@ R2
 Xsoc_pkg
 2C:/Users/Hussin/riscv-soc-validation/rtl/common/soc_pkg.sv
 R4
-R18
+R6
 !i10b 1
 !s100 [Rb[z`Y?=<9BeOkSkQcd^1
 IkLN1^WJUlULN_W1AX=UW73
@@ -502,13 +559,13 @@ w1771023477
 8C:/Users/Hussin/riscv-soc-validation/rtl/common/soc_pkg.sv
 FC:/Users/Hussin/riscv-soc-validation/rtl/common/soc_pkg.sv
 !i122 0
-R19
+R18
 VkLN1^WJUlULN_W1AX=UW73
 R11
 r1
 !s85 0
 31
-R20
+!s108 1771460447.000000
 !s107 C:/Users/Hussin/riscv-soc-validation/rtl/common/soc_pkg.sv|
 !s90 -sv|-work|work|+incdir+C:/Users/Hussin/riscv-soc-validation/rtl/common|C:/Users/Hussin/riscv-soc-validation/rtl/common/soc_pkg.sv|
 !i113 0
@@ -516,11 +573,11 @@ R15
 R16
 R2
 vsoc_top
-Z46 2C:/Users/Hussin/riscv-soc-validation/rtl/integration/soc_top.sv
+Z53 2C:/Users/Hussin/riscv-soc-validation/rtl/integration/soc_top.sv
 R4
 R5
 DXx4 work 15 soc_top_sv_unit 0 22 nHLBJPPo]09H<iLX52;i^3
-R6
+R20
 R7
 r1
 !s85 0
@@ -530,25 +587,25 @@ IKgzX:I2kolnG:XkN;`WRg0
 !s105 soc_top_sv_unit
 S1
 R1
-Z47 w1771223259
-Z48 8C:/Users/Hussin/riscv-soc-validation/rtl/integration/soc_top.sv
-Z49 FC:/Users/Hussin/riscv-soc-validation/rtl/integration/soc_top.sv
+Z54 w1771223259
+Z55 8C:/Users/Hussin/riscv-soc-validation/rtl/integration/soc_top.sv
+Z56 FC:/Users/Hussin/riscv-soc-validation/rtl/integration/soc_top.sv
 !i122 8
 L0 9 89
 R11
 31
-R12
-Z50 !s107 C:/Users/Hussin/riscv-soc-validation/rtl/integration/soc_top.sv|
-Z51 !s90 -sv|-work|work|+incdir+C:/Users/Hussin/riscv-soc-validation/rtl/common|C:/Users/Hussin/riscv-soc-validation/rtl/integration/soc_top.sv|
+R24
+Z57 !s107 C:/Users/Hussin/riscv-soc-validation/rtl/integration/soc_top.sv|
+Z58 !s90 -sv|-work|work|+incdir+C:/Users/Hussin/riscv-soc-validation/rtl/common|C:/Users/Hussin/riscv-soc-validation/rtl/integration/soc_top.sv|
 !i113 0
 R15
 R16
 R2
 Xsoc_top_sv_unit
-R46
+R53
 R4
 R5
-R6
+R20
 VnHLBJPPo]09H<iLX52;i^3
 r1
 !s85 0
@@ -558,54 +615,54 @@ InHLBJPPo]09H<iLX52;i^3
 !i103 1
 S1
 R1
-R47
-R48
-R49
+R54
+R55
+R56
 !i122 8
-L0 7 0
+R52
 R11
 31
-R12
-R50
-R51
+R24
+R57
+R58
 !i113 0
 R15
 R16
 R2
 vtb_soc_top
-Z52 2C:/Users/Hussin/riscv-soc-validation/verification/testbench/tb_soc_top.sv
+Z59 2C:/Users/Hussin/riscv-soc-validation/verification/testbench/tb_soc_top.sv
 R4
 R5
 DXx4 work 18 tb_soc_top_sv_unit 0 22 3TZeNGjOK?ah7P`4>NzcT2
-Z53 !s110 1771224461
+R20
 R7
 r1
 !s85 0
 !i10b 1
-!s100 7<JMDGXEI6Nb>;J2R34Al0
-I25cVd<noGGFmM6G:`X1k<2
+!s100 CzLX5nio4L3dDlkIQiXCT3
+IE=_;2b<m3l?cSab0enI;I3
 !s105 tb_soc_top_sv_unit
 S1
 R1
-Z54 w1771191836
-Z55 8C:/Users/Hussin/riscv-soc-validation/verification/testbench/tb_soc_top.sv
-Z56 FC:/Users/Hussin/riscv-soc-validation/verification/testbench/tb_soc_top.sv
-!i122 9
-L0 11 116
+Z60 w1771459883
+Z61 8C:/Users/Hussin/riscv-soc-validation/verification/testbench/tb_soc_top.sv
+Z62 FC:/Users/Hussin/riscv-soc-validation/verification/testbench/tb_soc_top.sv
+!i122 10
+L0 11 141
 R11
 31
-R12
-Z57 !s107 C:/Users/Hussin/riscv-soc-validation/verification/testbench/tb_soc_top.sv|
-Z58 !s90 -sv|-work|work|+incdir+C:/Users/Hussin/riscv-soc-validation/rtl/common|C:/Users/Hussin/riscv-soc-validation/verification/testbench/tb_soc_top.sv|
+R24
+Z63 !s107 C:/Users/Hussin/riscv-soc-validation/verification/testbench/tb_soc_top.sv|
+Z64 !s90 -sv|-work|work|+incdir+C:/Users/Hussin/riscv-soc-validation/rtl/common|C:/Users/Hussin/riscv-soc-validation/verification/testbench/tb_soc_top.sv|
 !i113 0
 R15
 R16
 R2
 Xtb_soc_top_sv_unit
-R52
+R59
 R4
 R5
-R53
+R20
 V3TZeNGjOK?ah7P`4>NzcT2
 r1
 !s85 0
@@ -615,16 +672,16 @@ I3TZeNGjOK?ah7P`4>NzcT2
 !i103 1
 S1
 R1
-R54
-R55
-R56
-!i122 9
+R60
+R61
+R62
+!i122 10
 R17
 R11
 31
-R12
-R57
-R58
+R24
+R63
+R64
 !i113 0
 R15
 R16

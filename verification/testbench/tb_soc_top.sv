@@ -40,6 +40,31 @@ module tb_soc_top;
         .pmu_state     (pmu_state),
         .pwr_good      (pwr_good)
     );
+
+        //==========================================================================
+    // SystemVerilog Assertions
+    //==========================================================================
+    
+    soc_assertions u_assertions (
+        .clk          (clk),
+        .rst_n        (rst_n),
+        
+        // PMU signals
+        .pmu_state    (dut.pmu_state),
+        .pwr_good     (dut.pwr_good),
+        .core_pwr_en  (dut.core_pwr_en),
+        .core_clk_en  (dut.core_clk_en),
+        
+        // Boot signals
+        .boot_stage   (dut.boot_stage),
+        .boot_complete(dut.boot_complete),
+        
+        // Memory signals
+        .mem_valid    (dut.cpu_bus.valid),
+        .mem_ready    (dut.cpu_bus.ready),
+        .mem_addr     (dut.cpu_bus.addr),
+        .mem_rdata    (dut.cpu_bus.rdata)
+    );
     
     //==========================================================================
     // Test Stimulus

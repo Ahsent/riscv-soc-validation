@@ -39,6 +39,10 @@ vlog -sv -work work +incdir+$RTL_ROOT/common $RTL_ROOT/integration/mem_interconn
 echo "Compiling SoC Top..."
 vlog -sv -work work +incdir+$RTL_ROOT/common $RTL_ROOT/integration/soc_top.sv
 
+# Compile assertions
+echo "Compiling assertions..."
+vlog -sv -work work +incdir+$RTL_ROOT/common $PROJECT_ROOT/verification/assertions/soc_assertions.sv
+
 # Compile testbench
 echo "Compiling testbench..."
 vlog -sv -work work +incdir+$RTL_ROOT/common $TB_ROOT/tb_soc_top.sv

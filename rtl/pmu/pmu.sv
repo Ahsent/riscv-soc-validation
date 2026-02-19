@@ -96,7 +96,9 @@ module pmu (
         end else begin
             case (current_state)
                 PWR_STATE_OFF: begin
-                    current_state <= PWR_STATE_RESET;
+                   current_state <= PWR_STATE_RESET; // CORRECT
+                 //PWR_STATE_OFF: begin
+                    //current_state <= PWR_STATE_ACTIVE;  // WRONG - Skips reset state     
                     state_transition_cnt <= state_transition_cnt + 1'b1;
                     pwr_seq_timer <= 8'h0;
                 end

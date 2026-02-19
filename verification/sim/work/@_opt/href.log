@@ -1,9 +1,17 @@
+BEGIN 1:soc_top:fast:work
+    pwr_good :  1:tb_soc_top:fast:work
+    core_clk_en :  1:tb_soc_top:fast:work
+    boot_complete :  1:tb_soc_top:fast:work
+    pmu_state :  1:tb_soc_top:fast:work
+    core_pwr_en :  1:tb_soc_top:fast:work
+    boot_stage :  1:tb_soc_top:fast:work
+END 
 BEGIN 3:mem_if:fast__1:work
-    wstrb :  1:mem_interconnect:fast:work 1:simple_ram:fast:work 1:riscv_core_wrapper:fast:work
-    addr :  1:mem_interconnect:fast:work 1:boot_rom:fast:work 1:simple_ram:fast:work 1:riscv_core_wrapper:fast:work 1:pmu:fast:work
-    rdata :  1:mem_interconnect:fast:work 1:boot_rom:fast:work 1:simple_ram:fast:work 1:riscv_core_wrapper:fast:work 1:pmu:fast:work
-    ready :  1:mem_interconnect:fast:work 1:boot_rom:fast:work 1:simple_ram:fast:work 1:riscv_core_wrapper:fast:work 1:pmu:fast:work
-    wdata :  1:mem_interconnect:fast:work 1:simple_ram:fast:work 1:riscv_core_wrapper:fast:work 1:pmu:fast:work
-    valid :  1:mem_interconnect:fast:work 1:boot_rom:fast:work 1:simple_ram:fast:work 1:riscv_core_wrapper:fast:work 1:pmu:fast:work
-    we :  1:mem_interconnect:fast:work 1:boot_rom:fast:work 1:simple_ram:fast:work 1:riscv_core_wrapper:fast:work 1:pmu:fast:work
+    we :  1:mem_interconnect:fast:work 1:riscv_core_wrapper:fast:work 1:pmu:fast:work 1:boot_rom:fast:work 1:simple_ram:fast:work
+    wstrb :  1:mem_interconnect:fast:work 1:riscv_core_wrapper:fast:work 1:simple_ram:fast:work
+    addr :  1:mem_interconnect:fast:work 1:tb_soc_top:fast:work 1:riscv_core_wrapper:fast:work 1:pmu:fast:work 1:boot_rom:fast:work 1:simple_ram:fast:work
+    rdata :  1:mem_interconnect:fast:work 1:tb_soc_top:fast:work 1:riscv_core_wrapper:fast:work 1:pmu:fast:work 1:boot_rom:fast:work 1:simple_ram:fast:work
+    ready :  1:mem_interconnect:fast:work 1:tb_soc_top:fast:work 1:riscv_core_wrapper:fast:work 1:pmu:fast:work 1:boot_rom:fast:work 1:simple_ram:fast:work
+    wdata :  1:mem_interconnect:fast:work 1:riscv_core_wrapper:fast:work 1:pmu:fast:work 1:simple_ram:fast:work
+    valid :  1:mem_interconnect:fast:work 1:tb_soc_top:fast:work 1:riscv_core_wrapper:fast:work 1:pmu:fast:work 1:boot_rom:fast:work 1:simple_ram:fast:work
 END 
